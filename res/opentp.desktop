@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=OpenTP
+GenericName=Theme Park reimplementation
+Comment=Open reimplementation of Theme Park (Bullfrog, 1994)
+Exec=opentp
+Icon=opentp
+Terminal=false
+Categories=Game;Simulation;
+Keywords=theme;park;bullfrog;simulation;
+StartupNotify=true

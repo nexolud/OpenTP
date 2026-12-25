@@ -74,6 +74,33 @@ If MSYS2 is not in `C:\msys64`, type `set MSYS2_ROOT=D:\path\to\msys64` in the t
 uses mingw-w64 (installed via Homebrew if needed) and the official SDL2 / SDL2_ttf mingw builds
 (downloaded into `build-win/deps`). Output: `dist/OpenTP-win64.zip` (a single `OpenTP.exe`, no game data).
 
+## Build and run (Linux)
+
+You need your own copy of Theme Park (for example the GOG version). Nothing from the game is included.
+
+1. **Get the source code**:
+
+       git clone https://github.com/nexolud/OpenTP.git
+       cd OpenTP
+
+2. **Build**: run the script; it installs GCC, CMake, SDL2 and SDL2_ttf through your package manager
+   (apt, dnf, pacman or zypper) on the first run, then compiles:
+
+       ./build-linux.sh
+
+   To skip dependency installation (already installed):
+
+       SKIP_DEPS=1 ./build-linux.sh
+
+3. **Play**: launch `./build/opentp` (or `dist/OpenTP-linux-x64/opentp`). On first launch, show it your
+   Theme Park folder (the one containing `MAIN.EXE` and `DATA`), or drag the folder onto the window.
+
+The script also produces `dist/OpenTP-linux-x64.tar.gz`, `dist/opentp_0.1_amd64.deb` and
+`dist/opentp-*.x86_64.rpm`. Install system-wide with `tools/install-linux.sh` (per user) or the
+generated package.
+
+Saves and settings: `$XDG_CONFIG_HOME/OpenTP/` (usually `~/.config/OpenTP/`).
+
 ## Two interfaces
 
 - **OpenTP** (default): a modern interface built on top of the same simulation — see below.

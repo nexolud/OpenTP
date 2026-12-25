@@ -1,0 +1,12 @@
+Package: opentp
+Version: 0.1
+Section: games
+Priority: optional
+Architecture: amd64
+Depends: libsdl2-2.0-0, libsdl2-ttf-2.0-0, libc6
+Maintainer: OpenTP contributors <opentp@example.org>
+Description: Open reimplementation of Theme Park (Bullfrog, 1994)
+ OpenTP is a full, hand-written reimplementation of the Theme Park engine
+ in C99 + SDL2. No game data is included; the player provides their own
+ copy of Theme Park.
+Homepage: https://github.com/nexolud/OpenTP
