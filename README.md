@@ -99,7 +99,7 @@ The script also produces `dist/OpenTP-linux-x64.tar.gz`, `dist/opentp_0.1_amd64.
 `dist/opentp-*.x86_64.rpm`. Install system-wide with `tools/install-linux.sh` (per user) or the
 generated package.
 
-Saves and settings: `$XDG_CONFIG_HOME/OpenTP/` (usually `~/.config/OpenTP/`).
+Saves and settings: SDL pref path, usually `~/.local/share/OpenTP/OpenTP/`.
 
 ## Two interfaces
 
