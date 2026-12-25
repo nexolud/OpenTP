@@ -44,7 +44,7 @@ Aucun fichier du jeu d'origine n'est fourni. Il vous faut votre copie de Theme P
 (par exemple la version GOG). Lancez opentp : au premier lancement, montrez
 le dossier du jeu (celui qui contient MAIN.EXE et DATA), ou glissez-le sur la fenêtre.
 
-Sauvegardes et réglages : ~/.config/OpenTP/ (ou $XDG_CONFIG_HOME/OpenTP/).
+Sauvegardes et réglages : dossier préférence SDL, en général ~/.local/share/OpenTP/OpenTP/.
 
 No original game files are included. You need your own copy of Theme Park (e.g. GOG).
 On first launch, show the game folder (the one containing MAIN.EXE and DATA).
