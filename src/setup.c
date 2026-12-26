@@ -96,6 +96,29 @@ int setup_autodetect(const char *basepath, char *out, size_t n)
                                  "C:/Program Files (x86)/Origin Games/Theme Park", "C:/THEMEPRK", NULL };
     for (int k = 0; WIN[k]; k++) if (setup_find_data(WIN[k], out, n)) return 1;
 #endif
+#ifndef _WIN32
+    {
+        const char *home = getenv("HOME");
+        if (home && home[0]) {
+            static const char *RELS[] = {
+                "/.steam/steam/steamapps/common/Theme Park",
+                "/.local/share/Steam/steamapps/common/Theme Park",
+                "/.wine/drive_c/GOG Games/Theme Park",
+                "/.wine/drive_c/Program Files/GOG Galaxy/Games/Theme Park",
+                "/Games/theme-park/drive_c/GOG Games/Theme Park",
+                "/Games/Theme Park",
+                "/games/theme-park/drive_c/GOG Games/Theme Park",
+                NULL
+            };
+            for (int k = 0; RELS[k]; k++) {
+                snprintf(p, sizeof p, "%s%s", home, RELS[k]);
+                if (setup_find_data(p, out, n)) return 1;
+            }
+        }
+        static const char *ABS[] = { "/opt/Theme Park", "/opt/theme-park", "/usr/share/theme-park", NULL };
+        for (int k = 0; ABS[k]; k++) if (setup_find_data(ABS[k], out, n)) return 1;
+    }
+#endif
     return 0;
 }
 

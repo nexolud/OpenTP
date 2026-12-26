@@ -56,13 +56,35 @@ static float ui_scale = 1.0f;       /* unités d'interface par point de fenêtre
 
 /* ---------------------------------------------------------------- textes */
 #ifdef OTP_HAVE_TTF
-static const char *FONT_PATHS[2][8] = {
+static const char *FONT_PATHS[2][24] = {
     { "/System/Library/Fonts/Geneva.ttf", "/System/Library/Fonts/Supplemental/Verdana.ttf", "/System/Library/Fonts/Supplemental/Arial.ttf",
       "/System/Library/Fonts/Helvetica.ttc", "/Library/Fonts/Arial.ttf",
-      "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "C:/Windows/Fonts/segoeui.ttf", NULL },
+      "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+      "/usr/share/fonts/dejavu-sans-fonts/DejaVuSans.ttf",
+      "/usr/share/fonts/liberation-sans-fonts/LiberationSans-Regular.ttf",
+      "/usr/share/fonts/liberation/LiberationSans-Regular.ttf",
+      "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+      "/usr/share/fonts/google-noto/NotoSans-Regular.ttf",
+      "/usr/share/fonts/noto/NotoSans-Regular.ttf",
+      "/usr/share/fonts/google-droid-sans-fonts/DroidSans.ttf",
+      "/usr/share/fonts/droid/DroidSans.ttf",
+      "/usr/share/fonts/adwaita-sans-fonts/AdwaitaSans-Regular.ttf",
+      "/usr/share/fonts/cantarell/Cantarell-Regular.otf",
+      "C:/Windows/Fonts/segoeui.ttf", NULL },
     { "/System/Library/Fonts/Supplemental/Arial Narrow Bold.ttf", "/System/Library/Fonts/Supplemental/Arial Rounded Bold.ttf", "/System/Library/Fonts/Supplemental/Verdana Bold.ttf",
       "/System/Library/Fonts/Supplemental/Arial Bold.ttf", "/Library/Fonts/Arial Bold.ttf",
-      "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "C:/Windows/Fonts/segoeuib.ttf", NULL },
+      "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+      "/usr/share/fonts/dejavu-sans-fonts/DejaVuSans-Bold.ttf",
+      "/usr/share/fonts/liberation-sans-fonts/LiberationSans-Bold.ttf",
+      "/usr/share/fonts/liberation/LiberationSans-Bold.ttf",
+      "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+      "/usr/share/fonts/google-noto/NotoSans-Bold.ttf",
+      "/usr/share/fonts/noto/NotoSans-Bold.ttf",
+      "/usr/share/fonts/google-droid-sans-fonts/DroidSans-Bold.ttf",
+      "/usr/share/fonts/droid/DroidSans-Bold.ttf",
+      "/usr/share/fonts/adwaita-sans-fonts/AdwaitaSans-Bold.ttf",
+      "/usr/share/fonts/cantarell/Cantarell-Bold.otf",
+      "C:/Windows/Fonts/segoeuib.ttf", NULL },
 };
 static const char *font_file[2];
 static struct { int px; TTF_Font *f; } fonts[2][24];
